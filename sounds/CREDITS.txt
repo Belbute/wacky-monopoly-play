@@ -1,0 +1,19 @@
+Sound effects. Every source is CC0 1.0 (public domain): https://creativecommons.org/publicdomain/zero/1.0/
+Credit is not required; the sources are listed so they can be found again. All were trimmed and levelled.
+
+dice.mp3: "Dice (3) slam on felt" by 2BACH https://freesound.org/s/185977/ and "Dice Clacking Together and Rolling into a Soft Tray" by WallyDM https://freesound.org/s/815672/
+  The hits are placed on the bounces of the 1.1 s dice animation (DICE_MS in ThreeBoard.tsx).
+step-1.mp3 to step-5.mp3: "Counter Moving" by SciFiSounds https://freesound.org/s/547930/
+notes.mp3: "banknote-counter" by madvedj https://freesound.org/s/178097/
+card.mp3: "Casino Audio" by Kenney https://kenney.nl/assets/casino-audio
+buy.mp3: "Cash Register Purchase" by Zott820 https://freesound.org/s/209578/
+jail.mp3: "Prison Cell Door sound effect" by endritprenku https://freesound.org/s/613498/
+bankrupt.mp3: "wah wah sad trombone" by kirbydx https://freesound.org/s/175409/
+win.mp3: "Success Fanfare Trumpets" by FunWithSound https://freesound.org/s/456966/
+laugh.mp3: "Wacky Laugh" by BlockFrog https://freesound.org/s/731882/
+slot-spin.mp3: "ARP Slot Machine Minor" by Johnnie_Holiday https://freesound.org/s/587380/
+slot-stop.mp3: "LightClunk1" by BMacZero https://freesound.org/s/94129/
+slot-pay.mp3: "Coins Shower - Rapid Coin Collection - 02" by boynet https://freesound.org/s/877908/
+slot-jackpot.mp3: "Jackpot Win" by Qvantor https://freesound.org/s/878618/
+roulette.mp3: "roulette_casino_evian" by f_ilippo https://freesound.org/s/59194/
+  The ball rolls, then rattles into its pocket as the 3.78 s wheel animation does (SPIN_MS in roulette.ts).

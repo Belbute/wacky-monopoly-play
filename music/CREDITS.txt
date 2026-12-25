@@ -1,0 +1,7 @@
+Background music. AI-generated instrumentals supplied by the game's owner on 2026-12-25. These are not CC0: check the generator's terms before any commercial use.
+All were levelled to -18 LUFS, trimmed of silence and saved as 112 kb/s MP3.
+
+01.mp3: "Cozy Game Night", made with Suno
+02.mp3: "Wacky Monopoly Swing"
+03.mp3: "AI_beats"
+04.mp3 to 11.mp3: "AI_beats (1)" to "AI_beats (8)", in order
